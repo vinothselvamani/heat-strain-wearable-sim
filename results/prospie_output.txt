@@ -1,0 +1,20 @@
+training mean  RMSE 0.505 median 0.497 [0.447,0.527]
+linear hr      RMSE 0.360 median 0.342 [0.327,0.357]
+gbt hr         RMSE 0.355 median 0.328 [0.314,0.351]
+gbt arm        RMSE 0.339 median 0.321 [0.299,0.352]
+gbt arm_air    RMSE 0.315 median 0.288 [0.270,0.307]
+gbt mean_air   RMSE 0.292 median 0.265 [0.253,0.286]
+ridge          RMSE 0.322 median 0.298 [0.278,0.324]
+forest         RMSE 0.314 median 0.276 [0.261,0.310]
+ekf            RMSE 0.520 median 0.483 [0.440,0.537]
+rows 14836 people 40 trials 155 target rows 14883
+improved vs hr 36
+p vs gbt hr 8.693659765413031e-07
+p vs linear hr 3.1401395972352475e-07
+p vs training mean 3.637978807091713e-12
+p vs ekf 1.3795215636491776e-08
+p vs ridge 0.11185002994352544
+p vs forest 0.6367651425298391
+p vs gbt arm 8.252464976976626e-05
+gbt hr sens 0.879 false-alarm ratio 0.309
+gbt arm_air sens 0.877 false-alarm ratio 0.276
